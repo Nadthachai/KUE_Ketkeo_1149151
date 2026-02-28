@@ -30,7 +30,7 @@ if ($filter_status !== "")
 $aufgaben = $conn->query($sql);
 $anzahl = $aufgaben->num_rows;
 
-// Alle Module ohne für Filter-Dropdown 
+// Alle Module ohne Duplikate für Filter-Dropdown 
 $module = $conn->query("SELECT DISTINCT modul FROM Aufgaben ORDER BY modul");
 ?>
 
